@@ -4,6 +4,13 @@ Skill [Claude Code](https://claude.com/claude-code) untuk membuat video kuis mat
 
 Setiap video berisi satu soal dengan dua pilihan, A atau B. Gayanya kartun warna-warni dengan guru sebagai pemandu. Teks dan subtitle muncul tepat saat narator mengucapkannya. Ada hitung mundur 3-2-1, lalu ajakan "pilih A tekan Like, pilih B tekan Subscribe" dengan tombol YouTube. Jawaban sengaja tidak dibuka, supaya penonton menjawab lewat Like atau Subscribe.
 
+## Contoh hasil
+| Soal | Ajakan Like | Penutup |
+|:---:|:---:|:---:|
+| <img src="docs/1-soal.jpg" width="250" alt="Adegan soal: HASIL DARI 7 x 8 ? dengan guru berpikir"> | <img src="docs/2-like.jpg" width="250" alt="Adegan ajakan: tombol Like YouTube diketuk, guru dua jempol"> | <img src="docs/3-akhir.jpg" width="250" alt="Adegan penutup: MANA PILIHANMU? kartu A 56 dan B 54, guru berkedip"> |
+
+*Contoh kuis 7 x 8. Gambar guru di screenshot ini dibuat dengan prompt di `references/guru.md`; buat versimu sendiri.*
+
 ## Pasang
 ```bash
 git clone https://github.com/Gebang-Studio/Kuis-Anak ~/.claude/skills/kuis-anak
